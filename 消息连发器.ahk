@@ -1,4 +1,14 @@
-﻿#NoEnv
+﻿; 自动获取管理员权限
+if not A_IsAdmin
+{
+    Run *RunAs "%A_ScriptFullPath%"
+    ExitApp
+}
+
+#NoEnv
+#SingleInstance Force
+
+#NoEnv
 #SingleInstance Force
 SendMode Input
 SetBatchLines, -1
