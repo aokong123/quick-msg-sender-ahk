@@ -1,9 +1,9 @@
 # quick-msg-sender-ahk
 
-由 AHKv1 编写，可快速发送预先准备的消息。
+消息连发器由 AHKv1 编写，可快速发送预先准备的消息。
 
 ### 下载
-[点击下载 v1.0.0 可执行文件](https://github.com/aokong123/quick-msg-sender-ahk/releases/download/v1.0.0/v1.0.0.exe)
+[点击下载 消息连发器v1.0.0 可执行文件](https://github.com/aokong123/quick-msg-sender-ahk/releases/download/v1.0.0/v1.0.0.exe)
 
 ---
 
