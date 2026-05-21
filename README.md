@@ -4,7 +4,7 @@
 
 ### 下载
 [点击下载 消息连发器v1.0.0 可执行文件](https://github.com/aokong123/quick-msg-sender-ahk/releases/download/v1.0.0/v1.0.0.exe)
-
+md5: f35a158f462db597a3cc398fe65043cd
 ---
 
 ### 免责声明 (Disclaimer)
