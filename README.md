@@ -3,8 +3,7 @@
 消息连发器，由 AHKv1 编写，可快速发送预先准备的消息。
 
 ### 📥 下载
-- [点击下载 消息连发器 v1.0.0](https://github.com/aokong123/quick-msg-sender-ahk/releases/download/v1.0.0/v1.0.0.exe)
-- **MD5**: `f35a158f462db597a3cc398f65043cd`
+- [点击下载 消息连发器 v1.0.1](https://github.com/aokong123/quick-msg-sender-ahk/releases/download/v1.0.1/v1.0.1.exe)`
 
 ---
 
